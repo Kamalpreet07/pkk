@@ -1,16 +1,18 @@
 
+
 function openEnvelope() {
+    document.getElementById("welcomeSection").style.display = "none";
 
-    document.getElementById("letterSection").style.display = "block";
+    const section = document.getElementById("letterSection");
+    section.style.display = "block";
 
-    document.getElementById("letterSection").scrollIntoView({
-        behavior: "smooth"
-    });
-
+    section.scrollIntoView({ behavior: "smooth" });
 }
 
 function openLetter() {
-
     document.getElementById("loveLetter").style.display = "block";
 
+    document.getElementById("loveLetter").scrollIntoView({
+        behavior: "smooth"
+    });
 }
