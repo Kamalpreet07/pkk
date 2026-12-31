@@ -1,5 +1,4 @@
 
-
 function openEnvelope() {
     document.getElementById("welcomeSection").style.display = "none";
 
