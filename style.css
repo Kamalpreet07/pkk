@@ -214,4 +214,39 @@ button:hover {
     color: #c2185b;
     margin-top: 20px;
 }
+/* Mobile screen adjustment */
+.container {
+    width: 90%;
+    max-width: 500px;
+    box-sizing: border-box;
+    padding: 30px 20px;
+    margin: 20px auto;
+    height: auto;
+    min-height: auto;
+}
 
+.message,
+.love-text,
+.love-letter {
+    white-space: normal;
+    overflow: visible;
+    height: auto;
+    line-height: 1.7;
+    overflow-wrap: break-word;
+}
+
+@media (max-width: 500px) {
+    body {
+        padding: 15px 0;
+    }
+
+    .container {
+        width: 94%;
+        padding: 25px 18px;
+    }
+
+    p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+}
